@@ -1,4 +1,5 @@
 # Multifandom-Guy
 I mostly only have my main among us guy as my profile but I sometimes change it if it's christmas or smth! :D
-<img width="888" height="400" alt="Tye-Pond" src="https://github.com/user-attachments/assets/c3edd6c3-4d32-4c9b-a426-d499ca4b1500" />
+<img width="220" height="252" alt="pony-town-_I ate the presents again---_-dance move 7-blinking-bg-padded-toy2-4x" src="https://github.com/user-attachments/assets/103e795b-8684-4ad6-9b00-46f34a1642e3" />
+
 I hardly use this but I sometimes look at it! :D
